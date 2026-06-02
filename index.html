@@ -469,7 +469,6 @@ function parseCSV(text) {
 
   document.getElementById('loading-screen').style.display = 'none';
   document.getElementById('game-screen').style.display    = 'block';
-  document.getElementById('results-screen').style.display = 'none';
   buildGrid();
   syncHeader();
 }
@@ -506,7 +505,6 @@ function buildGrid() {
   grid.innerHTML = '';
   const total = questions.filter(Boolean).length;
   document.getElementById('total-display').textContent = total;
-  document.getElementById('res-total').textContent = total;
 
   questions.forEach((q, i) => {
     const sq = document.createElement('button');
